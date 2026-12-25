@@ -1,0 +1,2 @@
+# terminy
+Pamiętnik terminów
